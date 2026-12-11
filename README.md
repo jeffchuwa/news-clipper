@@ -1,20 +1,40 @@
+**English** | [中文](README.zh-CN.md)
+
 # News Clipper
 
-把 Apple News 里正在看的文章导出为 PDF / Markdown / 纯文本：只保留标题、正文和插图，去掉推广、相关链接和版权声明。菜单栏小工具，快捷键 ⌃⌥S。
+Save the Apple News article you're reading as a PDF, Markdown or plain-text file: just the headline, the text and the pictures, without promotions, related-story links or copyright notices. It lives in the menu bar; press ⌃⌥S to export.
 
-这个仓库只放安装包和更新清单，不含源代码。
+This repository holds only the installer and the update feed, not the source code.
 
-## 安装
+## Requirements
 
-1. 下载最新版安装包：[NewsClipper.dmg](https://github.com/jeffchuwa/news-clipper/releases/latest/download/NewsClipper.dmg)
-2. 打开 DMG，把 News Clipper 拖进"应用程序"文件夹。
-3. 第一次打开时如果 macOS 提示无法验证开发者：到"系统设置 → 隐私与安全性"，在页面下方点"仍要打开"。每台电脑只需要一次。
-4. 按提示授予两项权限（系统设置 → 隐私与安全性）：
-   - **辅助功能**：读取 News 窗口里的文章。
-   - **完全磁盘访问**：读取 News 缓存里的原文结构和插图。
+- A Mac with Apple silicon (M-series)
+- macOS 14 Sonoma or later
 
-## 更新
+## Install
 
-软件每天自动检查一次更新，也可以在菜单栏图标里点"检查更新…"。有新版本时点"安装更新"，下载、校验、替换和重启都会自动完成。
+1. Download the latest installer: [NewsClipper.dmg](https://github.com/jeffchuwa/news-clipper/releases/latest/download/NewsClipper.dmg)
+2. Open the DMG and drag **News Clipper** to **Applications**.
+3. Open News Clipper from Applications. macOS asks once whether to open an app downloaded from the internet: click **Open**. The app is signed with a Developer ID and notarized by Apple.
+4. Grant two permissions in **System Settings › Privacy & Security**:
+   - **Accessibility**, to read the article in the News window.
+   - **Full Disk Access**, to read the article's structure and pictures from News's cache. Click **+** and choose **Applications › News Clipper**.
+5. Quit News Clipper from its menu-bar icon and open it again. When the menu shows no ⚠︎ items, it's ready.
 
-需要 macOS 14 或更高版本。
+## Use
+
+Open an article in Apple News and press **⌃⌥S**, or choose **Export Current News Article** from the menu-bar icon. Files are saved in a folder for each year.
+
+The menu-bar icon also lets you choose:
+
+- **Format**: PDF, Markdown or plain text
+- **Folder**: where exported articles are saved
+- **Language / 语言**: English or Chinese. By default the app follows your Mac's language.
+
+## Updates
+
+News Clipper checks for updates once a day, or choose **Check for Updates…** from the menu-bar icon. When a new version is available, click **Install Update**: it is downloaded, verified, installed and relaunched automatically.
+
+## Privacy
+
+Articles are read and saved on your Mac. The only time News Clipper goes online is the daily update check here on GitHub.
